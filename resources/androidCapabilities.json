@@ -1,0 +1,6 @@
+{
+  "platformName": "Android",
+  "deviceName": "Android Emulator",
+  "platformVersion": "13.0",
+  "app": "apps/demo.apk"
+}
